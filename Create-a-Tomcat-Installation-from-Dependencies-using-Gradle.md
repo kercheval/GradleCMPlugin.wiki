@@ -1,6 +1,6 @@
 There are sometimes reasons to setup a tomcat instance that can be run explicitly.  This gradle file shows how to obtain a specific tomcat release version from maven repositories and explicitly instantiate it so that you can deploy war files to it.
 
-The commented out section in tomcatAssemble is an example of how to create a ROOT context that points to your source (anywhere you want).
+The commented out section in tomcatAssemble is an example of how to create a ROOT context that points to your source (an interesting post regarding this at http://stackoverflow.com/questions/7276989/howto-set-the-context-path-of-a-web-application-in-tomcat-7-0).
 
     //
     // This file is responsible for assembling a tomcat reference
@@ -100,3 +100,9 @@ The commented out section in tomcatAssemble is an example of how to create a ROO
     clean {
         dependsOn(tomcatClean)
     }
+
+Using eclipse?  You may find these posts helpful...
+
+
+http://eclipse.dzone.com/tips/launching-and-debugging-tomcat
+http://www.coreservlets.com/Apache-Tomcat-Tutorial/tomcat-7-with-eclipse.html
