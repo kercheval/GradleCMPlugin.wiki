@@ -10,6 +10,7 @@ Detailed usage of the GradleCM plugins can be found in the readme at https://git
 
 The example section has concrete examples of how to accomplish standard tasks for project management
 
+- [Config File Management](wiki/Create-Development-and-User-Specific-Properties-with-Gradle)
 - [Tomcat Installation from Dependencies](wiki/Create-a-Tomcat-Installation-from-Dependencies-using-Gradle)
 - [Class Diagrams in JavaDoc using UMLGraph](wiki/Create-Javadoc-with-Class-Diagrams-using-UMLGraph-with-Gradle)
 - [Copy Static Content Using SSH](wiki/Copy-Static-Content-Using-SSH-and-Gradle)
