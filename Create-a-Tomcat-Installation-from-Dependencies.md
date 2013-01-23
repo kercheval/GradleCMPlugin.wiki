@@ -1,6 +1,6 @@
 There are sometimes reasons to setup a tomcat instance that can be run explicitly.  This gradle file shows how to obtain a specific tomcat release version from maven repositories and explicitly instantiate it so that you can deploy war files to it.
 
-The commented out section is an example of how to create a ROOT context that points to your source (anywhere you want).
+The commented out section in tomcatAssemble is an example of how to create a ROOT context that points to your source (anywhere you want).
 
     //
     // This file is responsible for assembling a tomcat reference
