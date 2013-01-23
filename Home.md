@@ -5,3 +5,7 @@ This wiki is intended for FAQ information.  Example gradle usage related to stan
 Detailed usage of the GradleCM plugins can be found in the readme at https://github.com/kercheval/GradleCMPlugin.
 
 ---
+
+## Gradle Examples
+
+[Tomcat Installation from Dependencies](wiki/Create-a-Tomcat-Installation-from-Dependencies-using-Gradle)
