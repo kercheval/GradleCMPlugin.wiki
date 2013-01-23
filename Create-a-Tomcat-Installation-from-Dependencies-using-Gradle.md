@@ -104,5 +104,5 @@ The commented out section in tomcatAssemble is an example of how to create a ROO
 Using eclipse?  You may find these posts helpful...
 
 
-http://eclipse.dzone.com/tips/launching-and-debugging-tomcat
-http://www.coreservlets.com/Apache-Tomcat-Tutorial/tomcat-7-with-eclipse.html
+- http://eclipse.dzone.com/tips/launching-and-debugging-tomcat
+- http://www.coreservlets.com/Apache-Tomcat-Tutorial/tomcat-7-with-eclipse.html
