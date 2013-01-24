@@ -63,7 +63,7 @@ This example file uses the SCP ant task to acquire the static content after prom
             if (console == null) {
                 password = reader.readLine()
             } else {
-                password = console.readPassword()
+                password = new String(console.readPassword())
             }
 
             //

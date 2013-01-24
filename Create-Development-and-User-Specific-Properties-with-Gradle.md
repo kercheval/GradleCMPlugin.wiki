@@ -2,23 +2,21 @@ The creation and use of properties files which are development environment speci
 
 Assuming you wanted to store property files in the dev/config directory.  The following directory structure would contain property files that are additive.
 
-  prod - contains default properties that ops/deployment may use as boilerplate.  These configuration files are used for production runs (not test)
-
-  dev - contains files named as in the prod directory, but contains only properties that are overriden form the base property file for dev runs.
-
-  user - contains user specific properties that override the properties found in dev.  This directory would be in .gitignore to avoid checkin of user specific files.
+- prod - contains default properties that ops/deployment may use as boilerplate.  These configuration files are used for production runs (not test)
+- dev - contains files named as in the prod directory, but contains only properties that are overriden form the base property file for dev runs.
+- user - contains user specific properties that override the properties found in dev.  This directory would be in .gitignore to avoid checkin of user specific files.
 
 
 Property loads occur in these directories in the following manner:
 
 For each file in dev (ie foo_test.properties)
-  - Compute the basefile name (ie foo.properties)
-  - Load defaults from prod (if the base file exists)
-  - Load defaults from dev (if the base file exists)
-  - Load the properties from the original file
-  - Load the overrides from user if an original file name exists
-  - Save the properties in the ouput config directory (build/config)
 
+- Compute the basefile name (ie foo.properties)
+- Load defaults from prod (if the base file exists)
+- Load defaults from dev (if the base file exists)
+- Load the properties from the original file
+- Load the overrides from user if an original file name exists
+- Save the properties in the ouput config directory (build/config)
 
 ## Create the Configuration Properties
 
