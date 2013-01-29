@@ -14,3 +14,4 @@ The example section has concrete examples of how to accomplish standard tasks fo
 - [Tomcat Installation from Dependencies](wiki/Create-a-Tomcat-Installation-from-Dependencies-using-Gradle)
 - [Class Diagrams in JavaDoc using UMLGraph](wiki/Create-Javadoc-with-Class-Diagrams-using-UMLGraph-with-Gradle)
 - [Copy Static Content Using SSH](wiki/Copy-Static-Content-Using-SSH-and-Gradle)
+- [Create JUNIT Test Reports in Root Project](wiki/Create-Test-Report-in-Root-Project-with-Gradle)
