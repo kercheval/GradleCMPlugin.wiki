@@ -12,6 +12,9 @@ Note that this implementation assumes the presence of Gradle 1.4 since it is usi
     // Add support for a global test report
     //
     task testReport(type: TestReport) {
+        setDescription('Generates a test report from all subproject test tasks')
+        setGroup(JavaBasePlugin.DOCUMENTATION_GROUP)
+
         //
         // Keep track of total failure count for later test and output
         //
