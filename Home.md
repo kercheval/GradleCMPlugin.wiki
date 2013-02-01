@@ -36,11 +36,11 @@ Without trying to justify them here, I will state the following as best practice
 
 Normally, your repository view will look something like this
 
-![Central Repository View](images/Reference_Github_Repo_View.png)
+![Central Repository View](wiki/images/Reference_Github_Repo_View.png)
 
 Your local repository view will normally be much more complex
 
-![Local Repository View](images/Local_Developer_Repo_View.png)
+![Local Repository View](wiki/images/Local_Developer_Repo_View.png)
 
 This reflects the more fluid nature of your local development environment and allows you to focus on creating a workflow that works best for you.  The project needs are different than yours and that is completely appropriate.  Only the mainline and release branches must look the same between the your repository and the central one that is normally being used for release.
 
