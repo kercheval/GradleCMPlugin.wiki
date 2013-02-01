@@ -15,3 +15,5 @@ The example section has concrete examples of how to accomplish standard tasks fo
 - [Class Diagrams in JavaDoc using UMLGraph](wiki/Create-Javadoc-with-Class-Diagrams-using-UMLGraph-with-Gradle)
 - [Copy Static Content Using SSH](wiki/Copy-Static-Content-Using-SSH-and-Gradle)
 - [Create JUNIT Test Reports in Root Project](wiki/Create-Test-Report-in-Root-Project-with-Gradle)
+- [Add Source JAR Files to Published Archives](wiki/Add-Source-JARS-to-Published-Archives-with-Gradle)
+
