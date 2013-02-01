@@ -4,13 +4,13 @@ This wiki is intended for FAQ information, example gradle usage related to stand
 
 Detailed usage of the GradleCM plugins can be found in the readme at https://github.com/kercheval/GradleCMPlugin.
 
-There are four main plugins currently to support configuration management.  These plugins can be used independently.
+There are four main plugins implemented currently to support configuration management.  These plugins can be used independently.
 
 ### VCS Plugin
 
 The VCS plugin was created as part of the need to detect information about and update the repositories in use to support releases.
 
-All of the other plugins in this of set use the library that support this plugin to accomplish tasks in the system.  The exposed methods this plugin support are information and status for the current repository.
+All of the other plugins in this of set use the library that support this plugin to accomplish tasks in the system.  The exposed methods this plugin supports exposes information and status for the current repository.
 
 ### Build Info (About) Plugin
 
@@ -26,7 +26,7 @@ The information is stored in a standard properties file to simplify programmatic
 
 ### Version Plugin
 
-The version plugin supports a sophisticated pattern based versioning based on tags by default that simplify the assignment of the version used for archive publication.
+The version plugin supports a sophisticated pattern based versioning based on tags (by default) that simplify the assignment of the version used for archive publication.
 
 The default pattern follows standard maven practices (major/minor/timestamp), but nearly any usage is supported.  Version manipulation methods are exposed to allow setting and incrementing version numbers based on whatever custom criteria you may choose.  
 
