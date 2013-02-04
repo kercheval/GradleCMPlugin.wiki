@@ -24,23 +24,26 @@ Note the use of the ant javadoc task to instantiate the doclet.
             dependsOn(compileJava)
 
             doLast {
-                ant.javadoc(classpath: configurations.compile.asPath, 
-                            sourcepath: file('src/main/java'), 
-                            packagenames: '*',
-                            destdir: "${docsDir}/javadoc",
-                            private: 'true',
-                            docletpath: configurations.umljavadoc.asPath) {
-                    doclet(name: 'org.umlgraph.doclet.UmlGraphDoc') {
-                        param(name: '-inferrel')
-                        param(name: '-inferdep')
-                        param(name: '-qualify')
-                        param(name: '-postfixpackage')
-                        param(name: '-hide', value: 'java.*')
-                        param(name: '-collpackages', value: 'java.util.*')
-                        param(name: '-nodefontsize', value: '9')
-                        param(name: '-nodefontpackagesize', value: '7')
-                        param(name: '-link', value: 'http://java.sun.com/j2se/1.5.0/docs/guide/javadoc/doclet/spec')
-                        param(name: '-link', value: 'http://java.sun.com/j2se/1.5/docs/api')
+                def javaFilePath = file('src/main/java')
+                if (javaFilePath.exists()) {
+                    ant.javadoc(classpath: (configurations.runtime + configurations.provided).asPath, 
+                                sourcepath: file('src/main/java'), 
+                                packagenames: '*',
+                                destdir: "${docsDir}/javadoc",
+                                private: 'true',
+                                docletpath: configurations.umljavadoc.asPath) {
+                        doclet(name: 'org.umlgraph.doclet.UmlGraphDoc') {
+                            param(name: '-inferrel')
+                            param(name: '-inferdep')
+                            param(name: '-qualify')
+                            param(name: '-postfixpackage')
+                            param(name: '-hide', value: 'java.*')
+                            param(name: '-collpackages', value: 'java.util.*')
+                            param(name: '-nodefontsize', value: '9')
+                            param(name: '-nodefontpackagesize', value: '7')
+                            param(name: '-link', value: 'http://java.sun.com/j2se/1.5.0/docs/guide/javadoc/doclet/spec')
+                            param(name: '-link', value: 'http://java.sun.com/j2se/1.5/docs/api')
+                        }
                     }
                 }
             }
