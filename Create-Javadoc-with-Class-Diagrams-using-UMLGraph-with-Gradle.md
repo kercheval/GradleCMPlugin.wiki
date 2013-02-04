@@ -21,6 +21,10 @@ Note the use of the ant javadoc task to instantiate the doclet.
             setDescription('Generates Javadoc API documentation with UMLGraph diagrams')
             setGroup(JavaBasePlugin.DOCUMENTATION_GROUP)
 
+            //
+            // While javadoc is not typically dependent on compilation, the compile steps
+            // sometimes generate some sources that we wish to have in the Javadoc.
+            //
             dependsOn(compileJava)
 
             doLast {
