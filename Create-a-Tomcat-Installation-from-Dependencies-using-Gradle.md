@@ -69,24 +69,22 @@ The commented out section in tomcatAssemble is an example of how to create a ROO
     // Uncomment if using ROOT contexts
     // def rootContextFile = file("$rootProject.projectDir/dev/tomcat/conf/Catalina/localhost/ROOT.xml")
 
-    task tomcatAssemble(type: Copy) {
+    task tomcatAssemble(type: Copy, dependsOn: tomcatDistCopy) {
 
-    // Uncomment if using ROOT contexts
-    //    outputs.files rootContextFile
+        // Uncomment if using ROOT contexts
+        //    outputs.files rootContextFile
 
-        dependsOn(tomcatDistCopy)
+        //
+        // Here is where the copy of a WAR file to our new tomcat webapp directory should occur.
+        // Normally, this will be a WAR file created in another task.
+        //
 
-    //
-    // Here is where the copy of a WAR file to our new tomcat webapp directory should occur.
-    // Normally, this will be a WAR file created in another task.
-    //
-
-    // This block creates a ROOT context file creation.  Change <yourApp> to the correct location.
-    //    doLast {
-    //        rootContextFile.parentFile.mkdirs()
-    //        rootContextFile.createNewFile()
-    //        rootContextFile.write "<Context docBase=\"/opt/mywebapps/<yourApp>\" path=\"\" reloadable=\"true\" />"
-    //    }
+        // This block creates a ROOT context file creation.  Change <yourApp> to the correct location.
+        //    doLast {
+        //        rootContextFile.parentFile.mkdirs()
+        //        rootContextFile.createNewFile()
+        //        rootContextFile.write "<Context docBase=\"/opt/mywebapps/<yourApp>\" path=\"\" reloadable=\"true\" />"
+        //    }
     }
 
 
@@ -97,9 +95,7 @@ The commented out section in tomcatAssemble is an example of how to create a ROO
         delete "$rootProject.projectDir/dev/tomcat"
     }
 
-    clean {
-        dependsOn(tomcatClean)
-    }
+    clean.dependsOn(tomcatClean)
 
 Using eclipse?  You may find these posts helpful...
 

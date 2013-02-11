@@ -17,15 +17,13 @@ Note the use of the ant javadoc task to instantiate the doclet.
             umljavadoc 'org.umlgraph:umlgraph:5.6'
         }
 
-        task javadoc(overwrite: true) {
+        //
+        // While javadoc is not typically dependent on compilation, the compile steps
+        // sometimes generate some sources that we wish to have in the Javadoc.
+        //
+        task javadoc(overwrite: true, dependsOn: compileJava) {
             setDescription('Generates Javadoc API documentation with UMLGraph diagrams')
             setGroup(JavaBasePlugin.DOCUMENTATION_GROUP)
-
-            //
-            // While javadoc is not typically dependent on compilation, the compile steps
-            // sometimes generate some sources that we wish to have in the Javadoc.
-            //
-            dependsOn(compileJava)
 
             doLast {
                 def javaFilePath = file('src/main/java')
